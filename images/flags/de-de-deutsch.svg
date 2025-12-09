@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.7.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Ebene_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="33px" height="23px" viewBox="0 0 33 23" style="enable-background:new 0 0 33 23;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#DD0000;}
+	.st1{fill:#FFCE00;}
+	.st2{opacity:0.21;fill:url(#xxx_00000067213546048323919160000017167437556544598169_);enable-background:new    ;}
+</style>
+<g>
+	<rect id="_x33_" width="33" height="23"/>
+	<rect id="_x32_" y="7.7" class="st0" width="33" height="15.3"/>
+	<rect id="_x31_" y="15.3" class="st1" width="33" height="7.7"/>
+	
+		<linearGradient id="xxx_00000109726520918575044830000012235608667021174972_" gradientUnits="userSpaceOnUse" x1="16.5" y1="7.7474" x2="16.5" y2="24" gradientTransform="matrix(1 0 0 -1 0 24)">
+		<stop  offset="0" style="stop-color:#FFFFFF"/>
+		<stop  offset="1" style="stop-color:#FFFFFF;stop-opacity:0.2"/>
+	</linearGradient>
+	
+		<path id="xxx" style="opacity:0.21;fill:url(#xxx_00000109726520918575044830000012235608667021174972_);enable-background:new    ;" d="
+		M0,0h33v7.1c0,0-4.4,6.9-15.6,8.7S0,13.7,0,13.7V0z"/>
+</g>
+</svg>
