@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /
+
+# Opcional: bloqueo extra para los crawlers más insistentes
+User-agent: Googlebot
+Disallow: /
+User-agent: Googlebot-Image
+Disallow: /
+User-agent: Bingbot
+Disallow: /
+User-agent: Slurp
+Disallow: /
